@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "app.cortena.ui.catalog"
-    compileSdk = libs.versions.androidCompileSdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.androidCompileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.androidCompileSdkMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
         applicationId = "app.cortena.ui.catalog"

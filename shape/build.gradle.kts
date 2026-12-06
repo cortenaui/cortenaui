@@ -12,7 +12,11 @@ plugins {
 kotlin {
     android {
         namespace = "framework.cortena.ui.shape"
-        compileSdk = libs.versions.androidCompileSdk.get().toInt()
+        compileSdk {
+            version = release(libs.versions.androidCompileSdk.get().toInt()) {
+                minorApiLevel = libs.versions.androidCompileSdkMinor.get().toInt()
+            }
+        }
         minSdk = libs.versions.androidMinSdkCore.get().toInt()
         compilerOptions { jvmTarget = JvmTarget.JVM_11 }
         withHostTest {}
