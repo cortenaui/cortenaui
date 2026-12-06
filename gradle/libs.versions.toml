@@ -7,7 +7,7 @@ androidTargetSdk = "37"
 androidMinSdk = "33"
 # :foundation, :shape, :motion
 androidMinSdkCore = "21"
-compose = "1.12.2"
+compose = "1.13.0"
 icons = "1.1.0"
 jetbrainsKotlinJvm = "2.4.21"
 kotlin = "2.4.21"
