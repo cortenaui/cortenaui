@@ -37,7 +37,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v5
 
       - name: Install Android SDK 37.1
-        run: sdkmanager "platforms;android-37.1"
+        run: |
+          sdk_root="${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK root is not set}}"
+          "$sdk_root/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$sdk_root" "platforms;android-37.1"
+          test -f "$sdk_root/platforms/android-37.1/android.jar"
 
       - name: Resolve version
         id: version
