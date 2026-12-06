@@ -2,6 +2,7 @@
 activityCompose = "1.13.0"
 agp = "9.5.3"
 androidCompileSdk = "37"
+androidCompileSdkMinor = "1"
 androidTargetSdk = "37"
 # :compose and :catalog
 androidMinSdk = "33"

@@ -34,6 +34,9 @@ jobs:
         with:
           gradle-home-cache-cleanup: true
 
+      - name: Install Android SDK 37.1
+        run: sdkmanager "platforms;android-37.1"
+
       - name: Compile all modules
         run: ./gradlew :foundation:compileAndroidMain :shape:compileAndroidMain :motion:compileAndroidMain :compose:compileAndroidMain :catalog:compileDebugKotlin --stacktrace
 

@@ -36,6 +36,9 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v5
 
+      - name: Install Android SDK 37.1
+        run: sdkmanager "platforms;android-37.1"
+
       - name: Resolve version
         id: version
         run: |
